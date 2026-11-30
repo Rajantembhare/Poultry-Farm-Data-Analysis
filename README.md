@@ -1,6 +1,4 @@
-<<<<<<< HEAD
- 
-# Poultry Farm Data Analysis
+ # Poultry Farm Data Analysis
 
 ## Project Overview
 This project analyzes broiler poultry farm data to understand farm performance, mortality, feed consumption, bird growth, and settlement details.
@@ -27,8 +25,6 @@ The farm has a capacity of approximately 7,000 broiler birds and operates under 
 ## Project Status
 Day 1: Project folder structure created.
 
-
-=======
 # Poultry-Farm-Data-Analysis
 Data analysis of a real broiler poultry farm using Python, SQL, Machine Learning and Power BI
->>>>>>> e04c455a51a9a315d5042f32ea372a6fc372aeb4
+
